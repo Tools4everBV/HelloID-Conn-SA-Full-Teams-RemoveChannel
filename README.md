@@ -21,7 +21,8 @@ By using this delegated form , you can remove Microsoft Teams channels through M
   Configure and grant admin consent for the following minimal application permissions:
   - `GroupMember.Read.All`
   - `ChannelSettings.Read.Group`
-  - `Channel.Delete.Group`
+  - `Channel.ReadBasic.All`
+  - `Channel.Delete.All`
 
 ### Connection settings
 
