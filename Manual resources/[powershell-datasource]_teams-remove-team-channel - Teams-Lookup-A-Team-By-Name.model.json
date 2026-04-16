@@ -1,18 +1,6 @@
 [
     {
-        "key":  "Visibility",
-        "type":  0
-    },
-    {
-        "key":  "GroupId",
-        "type":  0
-    },
-    {
-        "key":  "Mailaddress",
-        "type":  0
-    },
-    {
-        "key":  "MailNickName",
+        "key":  "Description",
         "type":  0
     },
     {
@@ -20,7 +8,19 @@
         "type":  0
     },
     {
-        "key":  "Description",
+        "key":  "Visibility",
+        "type":  0
+    },
+    {
+        "key":  "Mailaddress",
+        "type":  0
+    },
+    {
+        "key":  "GroupId",
+        "type":  0
+    },
+    {
+        "key":  "MailNickName",
         "type":  0
     }
 ]
